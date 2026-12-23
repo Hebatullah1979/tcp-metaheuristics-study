@@ -2,7 +2,7 @@
 
 Replication package for the paper *"Do Metaphor-Based Metaheuristics Improve Test Case
 Prioritization? An Empirical Study on Real Faults and Continuous-Integration Builds"* by
-Hebatullah Khattab and Amer Abu Salem, Computer Science Department, Zarqa University, Jordan.
+Hebatullah Khattab, Computer Science Department, Zarqa University, Jordan.
 
 The study compares four metaphor-based algorithms (GWO, WOA, HHO, AO) with three classical
 metaheuristics (GA, PSO, DE), random search and simple non-search prioritizers. All search
@@ -195,7 +195,7 @@ If you use this package, please cite the paper:
 
 ```bibtex
 @unpublished{khattab_tcp_metaheuristics,
-  author = {Khattab, Hebatullah and Abu Salem, Amer},
+  author = {Khattab, Hebatullah},
   title  = {Do Metaphor-Based Metaheuristics Improve Test Case Prioritization?
             An Empirical Study on Real Faults and Continuous-Integration Builds},
   note   = {Manuscript},
